@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Make vs Do Collocations</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 30px;
+    color: #222;
+}
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+}
+.task {
+    margin-bottom: 22px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #ddd;
+}
+button {
+    padding: 12px 18px;
+    margin-right: 10px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+.correct {
+    color: green;
+    font-weight: bold;
+}
+.incorrect {
+    color: darkred;
+    font-weight: bold;
+}
+.score {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Make vs Do Collocations Quiz</h1>
+
+    <div class="task">
+        <p><strong>1.</strong> The new system could _____ in productivity.</p>
+        <label><input type="radio" name="q1" value="make an improvement"> make an improvement</label><br>
+        <label><input type="radio" name="q1" value="do an improvement"> do an improvement</label>
+        <div id="result1"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>2.</strong> She wanted to _____ in her life after moving abroad.</p>
+        <label><input type="radio" name="q2" value="make a change"> make a change</label><br>
+        <label><input type="radio" name="q2" value="do a change"> do a change</label>
+        <div id="result2"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>3.</strong> Most students don’t enjoy having to _____ at weekends.</p>
+        <label><input type="radio" name="q3" value="make your homework"> make their homework</label><br>
+        <label><input type="radio" name="q3" value="do your homework"> do their homework</label>
+        <div id="result3"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>4.</strong> The company plans to _____ local schools.</p>
+        <label><input type="radio" name="q4" value="make a contribution to"> make a contribution to</label><br>
+        <label><input type="radio" name="q4" value="do a contribution to"> do a contribution to</label>
+        <div id="result4"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>5.</strong> It’s difficult to _____ in a completely new city.</p>
+        <label><input type="radio" name="q5" value="do friends"> do friends</label><br>
+        <label><input type="radio" name="q5" value="make friends"> make friends</label>
+        <div id="result5"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>6.</strong> My grandfather once _____ when I had no money for rent.</p>
+        <label><input type="radio" name="q6" value="do someone a good turn"> did me a good turn</label><br>
+        <label><input type="radio" name="q6" value="make someone a good turn"> did me a good turn</label>
+        <div id="result6"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>7.</strong> Too much stress can _____ to your mental health.</p>
+        <label><input type="radio" name="q7" value="do harm"> do harm</label><br>
+        <label><input type="radio" name="q7" value="make harm"> make harm</label>
+        <div id="result7"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>8.</strong> He actually _____ during the interview and everyone noticed.</p>
+        <label><input type="radio" name="q8" value="make a mistake"> made a mistake</label><br>
+        <label><input type="radio" name="q8" value="do a mistake"> did a mistake</label>
+        <div id="result8"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>9.</strong> Scientists will _____ to test the new medicine.</p>
+        <label><input type="radio" name="q9" value="make an experiment"> make an experiment</label><br>
+        <label><input type="radio" name="q9" value="do an experiment"> do an experiment</label>
+        <div id="result9"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>10.</strong> Learning a language takes time, so you need to _____.</p>
+        <label><input type="radio" name="q10" value="make an effort"> make an effort</label><br>
+        <label><input type="radio" name="q10" value="do an effort"> do an effort</label>
+        <div id="result10"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>11.</strong> I need to _____ before the battery dies.</p>
+        <label><input type="radio" name="q11" value="make a phone call"> make a phone call</label><br>
+        <label><input type="radio" name="q11" value="do a phone call"> do a phone call</label>
+        <div id="result11"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>12.</strong> She spent two hours trying to _____ before the party.</p>
+        <label><input type="radio" name="q12" value="make your hair"> her your hair</label><br>
+        <label><input type="radio" name="q12" value="do your hair"> do her  hair</label>
+        <div id="result12"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>13.</strong> You have to _____ quickly when opportunities appear.</p>
+        <label><input type="radio" name="q13" value="make a choice"> make a choice</label><br>
+        <label><input type="radio" name="q13" value="do a choice"> do a choice</label>
+        <div id="result13"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>14.</strong> He stayed home to _____ because his clothes were a mess.</p>
+        <label><input type="radio" name="q14" value="do the ironing"> do the ironing</label><br>
+        <label><input type="radio" name="q14" value="make the ironing"> make the ironing</label>
+        <div id="result14"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>15.</strong> He tried to _____ for forgetting her birthday.</p>
+        <label><input type="radio" name="q15" value="do an excuse"> do an excuse</label><br>
+        <label><input type="radio" name="q15" value="make an excuse"> make an excuse</label>
+        <div id="result15"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>16.</strong> If you want stronger muscles, you should _____ regularly.</p>
+        <label><input type="radio" name="q16" value="make exercises"> make exercises</label><br>
+        <label><input type="radio" name="q16" value="do exercises"> do exercises</label>
+        <div id="result16"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>17.</strong> The journalist refused to _____ about the scandal.</p>
+        <label><input type="radio" name="q17" value="make a comment"> make a comment</label><br>
+        <label><input type="radio" name="q17" value="do a comment"> do a comment</label>
+        <div id="result17"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>18.</strong> After months of practice, she finally began to _____.</p>
+        <label><input type="radio" name="q18" value="make progress"> make progress</label><br>
+        <label><input type="radio" name="q18" value="do progress"> do progress</label>
+        <div id="result18"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>19.</strong> We still need to _____ before the supermarket closes.</p>
+        <label><input type="radio" name="q19" value="make the shopping"> make the shopping</label><br>
+        <label><input type="radio" name="q19" value="do the shopping"> do the shopping</label>
+        <div id="result19"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>20.</strong> She has to _____ before the guests arrive tomorrow.</p>
+        <label><input type="radio" name="q20" value="do the washing"> do the washing</label><br>
+        <label><input type="radio" name="q20" value="make the washing"> make the washing</label>
+        <div id="result20"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>21.</strong> The storm _____ to the old bridge.</p>
+        <label><input type="radio" name="q21" value="do damage"> did serious damage</label><br>
+        <label><input type="radio" name="q21" value="make damage"> made serious damage</label>
+        <div id="result21"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>22.</strong> After hours of arguing, they finally managed to _____.</p>
+        <label><input type="radio" name="q22" value="do a decision"> do a decision</label><br>
+        <label><input type="radio" name="q22" value="make a decision"> make a decision</label>
+        <div id="result22"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>23.</strong> Even under pressure, she always tries to _____.</p>
+        <label><input type="radio" name="q23" value="do your best"> do her best</label><br>
+        <label><input type="radio" name="q23" value="make your best"> make her best</label>
+        <div id="result23"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>24.</strong> Could you _____ and help me carry this table?</p>
+        <label><input type="radio" name="q24" value="do someone a favour"> do me a favour</label><br>
+        <label><input type="radio" name="q24" value="make someone a favour"> make me a favour</label>
+        <div id="result24"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>25.</strong> We need to _____ the guests before the wedding ceremony.</p>
+        <label><input type="radio" name="q25" value="do arrangements for"> do arrangements for</label><br>
+        <label><input type="radio" name="q25" value="make arrangements for"> make arrangements for</label>
+        <div id="result25"></div>
+    </div>
+
+    <div class="task">
+        <p><strong>26.</strong> I can&#x27;t go out tonight because I need to _____.</p>
+        <label><input type="radio" name="q26" value="make some work"> make some work</label><br>
+        <label><input type="radio" name="q26" value="do some work"> do some work</label>
+        <div id="result26"></div>
+    </div>
+
+<div>
+<button onclick="checkAnswers()">Check Answers</button>
+<button onclick="revealAnswers()">Reveal Answers</button>
+<button onclick="refreshPage()">Refresh Page</button>
+</div>
+
+<div class="score" id="score"></div>
+
+</div>
+
+<script>
+const answers = {
+"q1": "make an improvement",
+"q2": "make a change",
+"q3": "do your homework",
+"q4": "make a contribution to",
+"q5": "make friends",
+"q6": "do someone a good turn",
+"q7": "do harm",
+"q8": "make a mistake",
+"q9": "do an experiment",
+"q10": "make an effort",
+"q11": "make a phone call",
+"q12": "do your hair",
+"q13": "make a choice",
+"q14": "do the ironing",
+"q15": "make an excuse",
+"q16": "do exercises",
+"q17": "make a comment",
+"q18": "make progress",
+"q19": "do the shopping",
+"q20": "do the washing",
+"q21": "do damage",
+"q22": "make a decision",
+"q23": "do your best",
+"q24": "do someone a favour",
+"q25": "make arrangements for",
+"q26": "do some work",
+
+};
+
+function checkAnswers() {
+    let score = 0;
+    let total = Object.keys(answers).length;
+
+    for (let key in answers) {
+        const selected = document.querySelector(`input[name="${key}"]:checked`);
+        const resultDiv = document.getElementById("result" + key.substring(1));
+
+        if (!selected) {
+            resultDiv.innerHTML = '<span class="incorrect">No answer selected</span>';
+            continue;
+        }
+
+        if (selected.value === answers[key]) {
+            score++;
+            resultDiv.innerHTML = '<span class="correct">Correct</span>';
+        } else {
+            resultDiv.innerHTML = '<span class="incorrect">Incorrect</span>';
+        }
+    }
+
+    document.getElementById("score").innerText = `Score: ${score}/${total}`;
+}
+
+function revealAnswers() {
+    for (let key in answers) {
+        const options = document.querySelectorAll(`input[name="${key}"]`);
+        options.forEach(option => {
+            if (option.value === answers[key]) {
+                option.checked = true;
+            }
+        });
+
+        const resultDiv = document.getElementById("result" + key.substring(1));
+        resultDiv.innerHTML = '<span class="correct">Answer revealed</span>';
+    }
+}
+
+function refreshPage() {
+    location.reload();
+}
+</script>
+</body>
+</html>
